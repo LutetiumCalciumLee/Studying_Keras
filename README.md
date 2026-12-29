@@ -946,9 +946,9 @@ improved_model.save(
 
 Baseline CNN은 기존 Test Dataset에서 **78.49%의 Accuracy**를 기록했습니다.
 
-이후 Data Augmentation, Dropout, EarlyStopping, ReduceLROnPlateau, ModelCheckpoint를 적용하여 개선한 CNN은 **96.24%의 Test Accuracy와 0.2013의 Test Loss**를 기록했습니다.
+이후 Data Augmentation, Dropout, EarlyStopping, ReduceLROnPlateau, ModelCheckpoint를 적용하여 개선한 CNN은 **96.24%의 Test Accuracy** 와 **0.2013의 Test Loss**를 기록했습니다.
 
-하지만 모델을 직접 촬영한 이미지 15장에 적용한 결과 정확도는 **46.67%**까지 감소했습니다.
+하지만 모델을 직접 촬영한 이미지 15장에 적용한 결과 정확도는 **46.67%** 까지 감소했습니다.
 
 이를 통해 기존 Test Dataset에서 높은 정확도를 기록하는 것만으로는 실제 환경에서도 동일한 성능을 보장할 수 없다는 것을 확인했습니다.
 
