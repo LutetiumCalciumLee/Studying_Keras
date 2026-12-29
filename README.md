@@ -871,7 +871,7 @@ Kaggle Dataset 이외의 환경에서도 모델이 제대로 작동하는지 확
 | Scissors |     4 |      5 |        80% |
 | **전체**   | **7** | **15** | **46.67%** |
 
-기존 Kaggle Test Dataset에서는 **96.24%의 Accuracy**를 기록했지만 직접 촬영한 이미지에서는 **46.67%**까지 감소했습니다.
+기존 Kaggle Test Dataset에서는 **96.24%의 Accuracy**를 기록했지만 직접 촬영한 이미지에서는 **46.67%** 까지 감소했습니다.
 
 ```text
 Kaggle Test Accuracy
